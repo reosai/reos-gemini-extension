@@ -1,7 +1,7 @@
 {
   "name": "reos",
   "version": "1.2.0",
-  "description": "Search, read and act on your user research in Reos: interviews, transcripts, observations, insights and reports, with answers that link back to the evidence.",
+  "description": "Your company's customer context layer in Reos: what customers said across calls, tickets, reviews and interviews, with answers linked back to the source.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "reos": {
